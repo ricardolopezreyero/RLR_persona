@@ -1,0 +1,111 @@
+{
+ "semana": "2026-11-23 a 2026-11-30",
+ "estado": "propuesta, sin programar: Ricardo aprueba en el chat",
+ "buscado_con": "BrowserOS neo · búsqueda de X (Top, lang:es, since:2026-11-23): colegiaturas, inscripciones escuelas, escuelas privadas, SEP, maestros plazas SEP, inteligencia artificial escuelas, bullying escuela, natalidad escuelas, vacaciones SEP diciembre",
+ "nota_horas": "Horas en los horarios de la guía (8:00 tarjeta, 13:30 texto, 20:30 largo). La lista de programados de X no se leyó en esta corrida: al aprobar, se acomodan en los huecos libres sin quitar nada.",
+ "alertas_de_datos": [
+  "Sigue fuera el salario docente de $7,890 MXN (retirado en público el 16-nov) y el 44 % de consultas sin respuesta (fuente de educación superior, no de colegios en México).",
+  "El 84.7 % de la consulta docente es cifra de la SEP presentada en la mañanera del 30-nov; se cita como dato de la consulta, sin juicio de partido.",
+  "El 71 % de reseñas (BrightLocal) mide consumidores de negocios locales en general, no solo familias que eligen colegio: el post lo dice así."
+ ],
+ "descartados": [
+  "«Niños con falda en las escuelas» (75K vistas): pelea de partidos y de género.",
+  "«Escuelas privadas ya están cerrando… ¿por qué nadie en Morena…?»: se toma el tema (natalidad y cierres), no el pleito de partido ni la etiqueta a la presidenta.",
+  "Escuelas infantiles privadas en España por la bajada de ratios (El Mundo, 89K): no es México.",
+  "Iniciativa de Morena para regular la IA en escuelas de CDMX: se toma el debate de la IA, no la iniciativa de partido.",
+  "Colegiaturas: solo anuncios de descuentos y deducción fiscal, sin conversación real."
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "tema": "Tormenta invernal: «¿mañana hay clases?»",
+   "por_que_es_tendencia": "Con la tormenta invernal del fin de semana, Grupo Fórmula publicó dos veces «¿habrá clases este lunes 30 de noviembre?» (1.5K y 1.9K vistas) y la SEP ajustó el horario de casi 200 mil alumnos de primaria por temporada invernal. La pregunta de las familias corrió por WhatsApp, no por correo.",
+   "ligas": [
+    "https://x.com/Radio_Formula/status/2127221074211315818",
+    "https://x.com/Radio_Formula/status/2127153532403146926",
+    "https://x.com/Radio_Formula/status/2125065542713147775"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mar 1-dic 8:00",
+   "texto": "Anoche las familias se hicieron una sola pregunta: ¿mañana hay clases?\n\nNo la buscaron en el correo del colegio. La buscaron en WhatsApp.\n\nWhatsApp se abre 98 de cada 100 veces. El correo, 21.\n\nEl colegio que contestó a las 9 de la noche ganó algo que no sale en ningún folleto: confianza. El que mandó la circular a las 7 de la mañana, la gastó.\n\nNo fue un aviso. Fue tu sistema de comunicación, a prueba.\n\n¿Quién contestó anoche el WhatsApp de tu colegio?",
+   "tarjeta": {
+    "etiqueta": "TORMENTA INVERNAL",
+    "arriba": "El aviso",
+    "tachado": "va por circular.",
+    "respuesta": "Va por WhatsApp.",
+    "pie": "WhatsApp se abre 98 de cada 100 veces; el correo, 21. YCloud / Aunoa."
+   },
+   "fuente": "Tendencia: Grupo Fórmula (29 y 30-nov-2026) y SEP, ajuste de horario invernal (Grupo Fórmula, 23-nov-2026). Dato: YCloud / Aunoa, tasa de apertura de WhatsApp ~98 % contra ~21 % del correo (serie «La realidad de la educación», pieza 19).",
+   "visual": "visuales/2026-11-30/Tendencia 01 · Va por WhatsApp · v1 · 2026-11-30 09h13.png"
+  },
+  {
+   "n": 2,
+   "tema": "Consulta SEP: 84.7 % de los maestros pide plazas por evaluación",
+   "por_que_es_tendencia": "Hoy, 30-nov, la SEP presentó su consulta sobre la carrera docente: 84.7 % de los maestros que respondieron prefiere asignar plazas y promociones con una valoración de conocimientos y aptitudes, no a discreción. Lo publicaron Reforma, NX Noticias y otros medios en la última hora.",
+   "ligas": [
+    "https://x.com/Reforma/status/2127418350087151642",
+    "https://x.com/NXNoticias/status/2127420458416947317",
+    "https://x.com/search?q=maestros%20plazas%20SEP%20lang%3Aes%20since%3A2026-11-23&f=top"
+   ],
+   "tipo": "texto",
+   "embudo": "confianza",
+   "hora_sugerida": "mar 1-dic 13:30",
+   "texto": "El maestro no le tiene miedo a que lo evalúen. Le tiene miedo a un sistema que no lo hace.\n\nLa SEP informó hoy que 84.7 % de los docentes que respondieron su consulta quiere que las plazas se den por conocimientos y aptitudes, no a discreción.\n\nAhora voltea al colegio privado. En nuestros Rayos X, 48 % no tiene plan de compensación para su equipo de admisiones. Sin meta, sin medición, sin premio.\n\nSi nadie mide a quién inscribe, todos ganan igual. Y el que más se esfuerza aprende que no vale la pena.\n\nNo es la persona. Es el sistema que no la mide.\n\n¿Cómo decides hoy a quién premiar en tu colegio?",
+   "fuente": "SEP, consulta nacional sobre la carrera docente (30-nov-2026), vía Reforma y NX Noticias: 84.7 %. SuperLeads, Rayos X corte 29-oct-2026: sin plan de compensación 48 % (n = 69). Muestra de instituciones que pidieron diagnóstico."
+  },
+  {
+   "n": 3,
+   "tema": "Natalidad y «las escuelas privadas ya están cerrando»",
+   "por_que_es_tendencia": "Esta semana circuló la idea de que la crisis demográfica ya está cerrando escuelas privadas (post con cita a un video viral), Cooperativa (Chile) publicó cómo la baja natalidad afectará a las escuelas y El Mundo (89K vistas) contó el pánico de escuelas infantiles privadas en España. La creencia de fondo en México: «faltan niños».",
+   "ligas": [
+    "https://x.com/AlfredoNarvaez/status/2126834349878436292",
+    "https://x.com/Cooperativa/status/2127372986957082973",
+    "https://x.com/elmundoes/status/2125326514866516159"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mié 2-dic 8:00",
+   "texto": "Tu colegio no se está vaciando por la natalidad.\n\nSí, nacen menos niños. Pero 35 % de los hogares de México puede pagar un colegio privado, y solo 10 % de los alumnos de primaria está en uno.\n\nHay más familias que pueden pagar que familias que están pagando.\n\nEl colegio que culpa a la natalidad deja de buscar a esas familias. El que no, las encuentra.\n\nNo faltan niños. Faltan razones para elegirte.",
+   "tarjeta": {
+    "etiqueta": "NATALIDAD",
+    "arriba": "Mi colegio se vacía porque",
+    "tachado": "faltan niños.",
+    "respuesta": "Faltan razones.",
+    "pie": "35 % de los hogares puede pagar privada; 10 % de primaria va. AMAI 2024 · Banco Mundial · SEP."
+   },
+   "fuente": "Regla NSE AMAI 2024 sobre ~38 millones de hogares (ENIGH, INEGI): niveles A/B, C+ y C suman 13.4 millones de hogares, 35 %. Matrícula primaria privada 10.4 % (SEP 2024-2025; Banco Mundial SE.PRM.PRIV.ZS). Serie «La realidad de la educación», piezas 22 y 23.",
+   "visual": "visuales/2026-11-30/Tendencia 03 · Faltan razones · v1 · 2026-11-30 09h13.png"
+  },
+  {
+   "n": 4,
+   "tema": "IA en las escuelas: ¿prohibir o usar?",
+   "por_que_es_tendencia": "Proceso (4.1K vistas) publicó que distritos escolares de EE. UU. restringen la IA de Google por temor a que perjudique el aprendizaje; Querétaro anunció que no prohibirá la IA en sus escuelas; WIRED abrió el debate de qué deben aprender los niños sin IA.",
+   "ligas": [
+    "https://x.com/proceso/status/2126420805592465683",
+    "https://x.com/malvarezvargas/status/2125627649301299355",
+    "https://x.com/wiredenespanol/status/2126038449321115694"
+   ],
+   "tipo": "texto",
+   "embudo": "alcance",
+   "hora_sugerida": "mié 2-dic 13:30",
+   "texto": "Todos discuten si la IA debe entrar al salón. Casi nadie pregunta por qué no ha entrado a la recepción.\n\nEn nuestros Rayos X, 71 % de las escuelas privadas lleva sus admisiones solo con WhatsApp y Excel. Solo 29 % tiene un CRM.\n\nEl colegio debate el futuro en clase mientras contesta a las familias como en 2010.\n\nLa decisión de inscribir a un hijo no empieza en el aula. Empieza en el primer mensaje.\n\nPregunta para dueños de colegio: ¿dónde le sirve más la IA a tu escuela hoy, en el salón o en admisiones?",
+   "fuente": "SuperLeads, Rayos X corte 29-oct-2026: solo WhatsApp y Excel 71 % (n = 83); con CRM 29 % (n = 83). Muestra de instituciones que pidieron diagnóstico. Tendencia: Proceso (27-nov-2026), Expreso Querétaro (25-nov-2026), WIRED en español (26-nov-2026)."
+  },
+  {
+   "n": 5,
+   "tema": "Bullying: el caso no se queda en el salón",
+   "por_que_es_tendencia": "El Gobierno de Guerrero lanzó la campaña #GuerrerosContraElBullying («no empieza en la escuela, sino en casa») y circularon casos de familias denunciando acoso escolar (uno con 6.9K vistas) y críticas a directivos que expulsaron a la víctima en vez de a los agresores.",
+   "ligas": [
+    "https://x.com/Gob_Guerrero/status/2126783190077723057",
+    "https://x.com/ingjuliorobles/status/2125955172429967499",
+    "https://x.com/MiguelJeuri/status/2125697347233501389"
+   ],
+   "tipo": "largo",
+   "embudo": "confianza",
+   "hora_sugerida": "jue 3-dic 20:30",
+   "texto": "Un caso de bullying no se queda en el salón. Termina en Google.\n\nEsta semana se movieron en X varios casos de acoso escolar. En casi todos, la queja ya no es el niño que molestó. Es cómo respondió la escuela.\n\nY así eligen las familias:\n\n1. 83 % de los consumidores lee reseñas en Google.\n2. 71 % no consideraría un negocio con menos de 3 estrellas.\n3. 88 % prefiere al negocio que responde todas sus reseñas.\n\nUn colegio puede tener 20 años de buena fama y perderla en una reseña sin respuesta.\n\nEl problema casi nunca es que pase. Siempre va a pasar algo. El problema es no tener un protocolo: quién responde, en cuánto tiempo, qué se le dice a la familia y qué queda escrito.\n\nNo es el niño. No es el maestro. Es el sistema que el colegio tiene, o no tiene, para cuando pasa.\n\n¿Tu colegio tiene escrito qué hace las primeras 24 horas después de una queja de bullying?",
+   "fuente": "BrightLocal, Local Consumer Review Survey 2024-2026 (83 % usa Google para leer reseñas; 71 % descarta menos de 3 estrellas; 88 % prefiere negocios que responden). Mide consumidores de negocios locales, no solo familias. Serie «La realidad de la educación», pieza 18."
+  }
+ ]
+}
