@@ -1,0 +1,120 @@
+{
+ "semana": "2026-12-07 a 2026-12-14",
+ "estado": "propuesta, sin programar: Ricardo aprueba en el chat",
+ "buscado_con": "BrowserOS neo · x.com/explore (Trending) y búsqueda de X (Top, lang:es, since:2026-12-07): colegiaturas, inscripciones escuelas, escuelas privadas, SEP, PISA educación, IA en el aula, bullying escuela, maestros SEP, vacaciones SEP diciembre, computadoras de cartón, salario mínimo 2027, aguinaldo colegiaturas, reinscripción, doctorado RVOE, Nueva Escuela Mexicana evaluación",
+ "nota_horas": "Horas en los horarios de la guía (8:00 tarjeta, 13:30 texto, 20:30 largo). La lista de programados de X se abrió pero no mostró contenido legible en esta corrida: al aprobar, se acomodan en los huecos libres sin quitar nada. El post del aguinaldo (3) pierde sentido después del viernes 18-dic.",
+ "titulares_que_funcionaron": "Corte 13-dic: arriba siguen los que abren con el número del sistema público («66% de los alumnos…», 109 vistas; «65 de cada 100 escuelas públicas…», 51) y «La reinscripción no es un trámite» (47). Por eso el 1 y el 5 abren con dato público y el 2 y el 3 con negación corta.",
+ "alertas_de_datos": [
+  "Siguen fuera el salario docente de $7,890 MXN (retirado en público el 16-nov), el 44 % de consultas sin respuesta (fuente de educación superior, no de colegios en México) y el 93 % de conexión nocturna.",
+  "Computadoras de cartón: el Gobierno de Oaxaca respondió que eran maquetas (El Universal Oaxaca, 12-dic). El post lo dice y no toma partido; se apoya en la cifra nacional.",
+  "El 10.5 % del salario mínimo 2027 es cifra de la Conasami vía Reporte Índigo y El CEO; no está en las series de la casa.",
+  "Universidades: 41 % de ocupación, 50 % de becados y 30 % de beca son medianas de nuestra muestra (n = 39, 27 y 26), instituciones que pidieron diagnóstico; no son el país. La relación entre título y descuento es opinión de Ricardo y el post la presenta como «opinión impopular».",
+  "Post 5: la SEP aclaró el 6-dic que el estudio del Instituto de Evidencia Educativa no es estimación nacional (vía @infodemiaMex). El post le da la razón a la SEP en eso y habla de la falta de medición propia; PISA sí existe y se cita."
+ ],
+ "descartados": [
+  "Libros de texto y Nueva Escuela Mexicana (197K y 294K vistas): es pelea de partidos con nombres propios. Se toma solo el tema de fondo (no hay con qué medir) en el post 5, sin nombres ni etiquetas.",
+  "Doctorados de figuras políticas (430K vistas): se toma el tema del RVOE y el valor del título para universidades privadas, sin nombrar a nadie.",
+  "Salario mínimo como pleito de «neoliberalismo» contra gobierno (106K, 191K): se toma solo el efecto en la nómina del colegio.",
+  "Bullying: nuevas medidas obligatorias (Publimetro, 684 vistas) y un caso en SLP (2.5K): poca conversación y el tema salió el 30-nov.",
+  "IA en el aula: BUAP (791 docentes capacitados) y profesores de la UNAM; poca conversación y el tema salió cuatro semanas seguidas.",
+  "Colegiaturas e inscripciones: solo anuncios de descuentos y ruido de España y Argentina.",
+  "Protesta de la Universidad Autónoma de Guerrero frente a la SEP: conflicto laboral, sin ángulo para dueños de colegio."
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "tema": "Computadoras de cartón en una secundaria de Oaxaca",
+   "por_que_es_tendencia": "Docentes y familias de la secundaria Macedonio Alcalá (Cuilápam de Guerrero, Oaxaca) mostraron que casi 400 alumnos toman informática con monitores y teclados de cartón. Lo publicaron Luis Cárdenas (31K vistas), La Red 5 Radio (6.8K), El Universal (5.7K) y Uno Noticias (2K); el gobierno estatal respondió que eran maquetas.",
+   "ligas": [
+    "https://x.com/LuisCardenasMx/status/2131499662964072903",
+    "https://x.com/El_Universal_Mx/status/2131605570687754529",
+    "https://x.com/UnoNoticias/status/2131894368176914837",
+    "https://x.com/ElUniversalOax/status/2131833218110247060"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mar 15-dic 8:00",
+   "texto": "La computadora de cartón no es de Oaxaca.\n\nEsta semana se hizo viral una secundaria donde casi 400 alumnos toman informática con monitores y teclados de cartón. El gobierno estatal dice que eran maquetas.\n\nDa igual quién tenga razón. El número es este: 65 de cada 100 escuelas públicas de México no tienen computadoras ni internet (SEP, ciclo 2023-2024).\n\nNo es una escuela. No es el maestro, que hizo lo que pudo con cartón. Es el sistema que lo dejó sin equipo.\n\nPregunta para dueños de colegio: la familia que vio ese video, ¿sabe qué hay en tu aula de cómputo?",
+   "tarjeta": {
+    "etiqueta": "COMPUTADORAS DE CARTÓN",
+    "arriba": "El problema",
+    "tachado": "es una escuela de Oaxaca.",
+    "respuesta": "Son 65 de cada 100.",
+    "pie": "65 de cada 100 escuelas públicas, sin computadoras ni internet. SEP, 2023-2024."
+   },
+   "fuente": "Tendencia: Luis Cárdenas, El Universal, Uno Noticias y El Universal Oaxaca (11 y 12-dic-2026). Dato: SEP, estadísticas de servicios básicos por plantel (ciclo 2023-2024); Coneval (2021). Serie «La realidad de la educación», pieza 04.",
+   "visual": "visuales/2026-12-14/Tendencia 01 · Son 65 de cada 100 · v1 · 2026-12-14 09h16.png"
+  },
+  {
+   "n": 2,
+   "tema": "Salario mínimo 2027: sube 10.5 % en enero",
+   "por_que_es_tendencia": "La Conasami acordó por unanimidad un aumento de 10.5 % al salario mínimo desde el 1 de enero de 2027. Fue la conversación económica de la semana: un post sobre el aumento llegó a 106K vistas, otro sobre negocios que solo son viables con salarios bajos a 17K, y Reporte Índigo publicó que el costo recae en las micro, pequeñas y medianas empresas.",
+   "ligas": [
+    "https://x.com/Reporte_Indigo/status/2130279699750203562",
+    "https://x.com/Reporte_Indigo/status/2132433530588131472",
+    "https://x.com/aest_erika/status/2130840062170648732",
+    "https://x.com/elceo__/status/2130805300743840203"
+   ],
+   "tipo": "texto",
+   "embudo": "confianza",
+   "hora_sugerida": "mar 15-dic 13:30",
+   "texto": "El salario mínimo no es lo que aprieta a tu colegio. Son tus lugares vacíos.\n\nEn enero sube 10.5 % (Conasami). Tu colegiatura de este ciclo ya está anunciada.\n\nLa reacción de siempre: recortar, o subir la cuota el próximo año.\n\nEn 102 Rayos X, la institución típica opera al 46 % de su capacidad. Y subir un solo punto la conversión de prospectos a inscritos vale $109,500 MXN al año.\n\nLa nómina cuesta lo mismo con el salón lleno que a la mitad. Lo que cambia es entre cuántos alumnos la repartes.\n\nNo es un problema de costos. Es de ocupación.\n\n¿Ya hiciste la cuenta de enero con el salón lleno?",
+   "fuente": "Conasami, aumento de 10.5 % al salario mínimo general para 2027, vigente el 1-ene-2027 (vía Reporte Índigo, 8-dic-2026, y El CEO, 9-dic-2026). SuperLeads, Rayos X corte 29-oct-2026: ocupación mediana 46.2 % (n = 98); ingreso extra por +1 punto de conversión, mediana $109,500 MXN al año (n = 93). Muestra de instituciones que pidieron diagnóstico."
+  },
+  {
+   "n": 3,
+   "tema": "Aguinaldo y vacaciones de invierno: del 18 de diciembre al 7 de enero",
+   "por_que_es_tendencia": "N+ (2.5K vistas), Reporte Índigo y Uno Noticias publicaron el calendario: último día de clases el viernes 18 de diciembre y regreso el 7 de enero. En paralelo corre la conversación del aguinaldo, que se paga antes del 20 de diciembre: «pagar deudas, colegiaturas o comprar tenis» (Alerta Qro) y avisos de guardar para las colegiaturas e inscripciones de enero.",
+   "ligas": [
+    "https://x.com/nmas/status/2130156666091954209",
+    "https://x.com/UnoNoticias/status/2130422553898291314",
+    "https://x.com/AlertaQro/status/2129949884312617104",
+    "https://x.com/Jaime_RO74/status/2131130488156831970"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mié 16-dic 8:00",
+   "texto": "El aguinaldo llega antes del 20 de diciembre. Tu colegio cierra el 18.\n\nEs la semana del año en que más familias tienen la inscripción completa en la mano. En nuestros Rayos X, la cuota de inscripción típica es de $3,750 MXN.\n\nY es la semana en que nadie contesta. Las clases regresan el 7 de enero.\n\nTres semanas sin respuesta, justo cuando hay con qué pagar.\n\nNo es falta de dinero. Es que no hay nadie de guardia.\n\n¿Quién contesta el WhatsApp de tu colegio del 19 de diciembre al 6 de enero?",
+   "tarjeta": {
+    "etiqueta": "AGUINALDO",
+    "arriba": "En diciembre",
+    "tachado": "no hay dinero.",
+    "respuesta": "No hay quien conteste.",
+    "pie": "Aguinaldo: antes del 20-dic. Sin clases: del 18-dic al 7-ene. Inscripción típica: $3,750 MXN (Rayos X, n = 44)."
+   },
+   "fuente": "Tendencia: N+ (7-dic-2026), Uno Noticias (8-dic-2026) y Alerta Qro (7-dic-2026): último día de clases 18-dic, regreso 7-ene; aguinaldo antes del 20 de diciembre. Dato: SuperLeads, Rayos X corte 29-oct-2026: cuota de inscripción mediana $3,749.50 MXN (n = 44). Muestra de instituciones que pidieron diagnóstico. «Más familias» es lectura de Ricardo, no medición.",
+   "visual": "visuales/2026-12-14/Tendencia 03 · No hay quien conteste · v1 · 2026-12-14 09h16.png"
+  },
+  {
+   "n": 4,
+   "tema": "Doctorados «patito» y el valor del RVOE",
+   "por_que_es_tendencia": "La semana se llenó de burlas a doctorados de universidades privadas poco conocidas (un post llegó a 430K vistas, otro a 50K) y de la exigencia «urge que regulen las universidades patito» (9.6K). El Universal publicó una columna sobre el tema (11K). La conversación fue contra personas; la creencia de fondo para una universidad privada es que el RVOE basta.",
+   "ligas": [
+    "https://x.com/tania__rd/status/2130834582438338899",
+    "https://x.com/Ferritortola/status/2131184315979731434",
+    "https://x.com/El_Universal_Mx/status/2132176223535337666",
+    "https://x.com/zegim/status/2131124382789505098"
+   ],
+   "tipo": "texto",
+   "embudo": "alcance",
+   "hora_sugerida": "mié 16-dic 13:30",
+   "texto": "Opinión impopular entre rectores: el RVOE ya no distingue a nadie.\n\nEsta semana X se burló de los doctorados «patito». La burla fue contra personas. El problema es del sistema: el mismo papel ampara a la universidad que exige y a la que no.\n\nEntonces la familia no puede distinguirlas. Y cuando no puede distinguir, compara precio.\n\nSe ve en nuestros Rayos X: la universidad privada típica está al 41 % de su capacidad. La mitad de sus alumnos tiene beca, de 30 % en promedio.\n\nCuando el título no se defiende solo, se defiende con descuento.\n\n¿Qué prueba tu universidad, además del papel?",
+   "fuente": "SuperLeads, Rayos X corte 29-oct-2026, universidades y posgrados: ocupación mediana 40.8 % (n = 39); alumnos becados, mediana 50 % (n = 27); beca promedio, mediana 30 % (n = 26). Muestra de instituciones que pidieron diagnóstico. Tendencia: búsqueda de X «doctorado RVOE / universidad patito» (9 a 13-dic-2026)."
+  },
+  {
+   "n": 5,
+   "tema": "Libros de texto y rezago en lectura: no hay con qué medir",
+   "por_que_es_tendencia": "Fue la conversación educativa más grande de la semana: la discusión por los libros de texto pasó de 190K vistas y un video de un salón de clases llegó a 294K. Además, un estudio del Instituto de Evidencia Educativa sobre rezago en lectura en tres estados se hizo viral y la SEP aclaró el 6-dic que no es una estimación nacional. Se toma solo el fondo: cómo se sabe si una escuela enseña.",
+   "ligas": [
+    "https://x.com/infodemiaMex/status/2129951963135570331",
+    "https://x.com/search?q=PISA%20educaci%C3%B3n%20lang%3Aes%20since%3A2026-12-07&f=top",
+    "https://x.com/search?q=%22Nueva%20Escuela%20Mexicana%22%20(PISA%20OR%20evaluaci%C3%B3n%20OR%20medir%20OR%20aprendizaje)%20lang%3Aes%20since%3A2026-12-05&f=top"
+   ],
+   "tipo": "largo",
+   "embudo": "confianza",
+   "hora_sugerida": "jue 17-dic 20:30",
+   "texto": "Desde 2019 México no mide su propia educación. Por eso esta semana nadie pudo ganar la discusión de los libros de texto.\n\nSe hizo viral un estudio de rezago en lectura en tres estados. La SEP respondió que no es una estimación nacional. Tiene razón. Y ese es el problema: la estimación nacional ya no la hace nadie aquí.\n\nAsí nos quedamos sin termómetro:\n\n1. 2019: desaparece el INEE, que evaluaba al sistema.\n2. 2025: desaparece Mejoredu, que lo sustituyó.\n3. Lo último de casa: 8 de cada 10 alumnos de 3.º de secundaria no lograron los aprendizajes esperados. No se publicó. Se filtró a la prensa.\n4. Lo único que queda viene de fuera: PISA. México bajó de 395 a 388 puntos en Matemáticas.\n\nSin medición, cualquier libro es bueno y cualquier libro es malo. Gana el que grita más fuerte.\n\nNo es el libro. No es el maestro. Es un sistema que decidió no medirse.\n\nAhora voltea a tu colegio. La familia que te visita trae la misma pregunta que todo el país: ¿cómo sé que aquí sí aprenden?\n\nSi tu respuesta es «somos de excelencia», estás en la misma discusión que los libros.\n\n¿Qué número de aprendizaje le enseñas a una familia en la primera cita?",
+   "fuente": "UNESCO, Estrategia de País México 2026-2031; desaparición del INEE (2019) y de Mejoredu (2025): serie «La realidad de la educación», pieza 10. Mejoredu, evaluación diagnóstica 2024-2025, no publicada y filtrada a la prensa (oct-2025): pieza 11. OCDE, PISA 2022 (395 en Matemáticas) y PISA 2025 (388): pieza 01. Tendencia: aclaración de la SEP del 6-dic-2026 sobre el estudio del Instituto de Evidencia Educativa, vía @infodemiaMex (7-dic-2026)."
+  }
+ ]
+}
