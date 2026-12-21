@@ -1,0 +1,108 @@
+{
+ "semana": "2026-12-14 a 2026-12-21",
+ "estado": "propuesta, sin programar: Ricardo aprueba en el chat",
+ "buscado_con": "BrowserOS neo · búsqueda de X (Top, lang:es, since:2026-12-14) y panel Trending: colegiaturas, inscripciones colegio, escuelas privadas, SEP vacaciones, maestros, bullying, PISA, inteligencia artificial, celulares, inglés SEP, universidades privadas, natalidad, salud mental, lectura, aguinaldo",
+ "nota_horas": "Horarios de la guía (8:00 tarjeta, 13:30 texto, 20:30 largo). La lista de programados de X abrió sin contenido legible: falta confirmar los huecos al aprobar, sin quitar nada. Semana de Navidad: se dejan libres el 24 y el 25.",
+ "titulares_que_funcionaron": "Corte 20-dic: alcance bajo y parejo (15 a 61 vistas, 0 likes), así que no hay un ganador claro. Arriba quedan la negación corta («La reinscripción no es un trámite», 61) y el número de mercado («México no tiene 45,000 colegios privados», 49). Los 5 abren con negación.",
+ "alertas_de_datos": [
+  "Semana floja: vacaciones desde el 18-dic. La conversación educativa mexicana fue chica (1.3K a 17K vistas); la más grande es de Argentina (74K).",
+  "Inglés: el estudio de Mexicanos Primero es de enero de 2015 y el post lo dice. NO se usa «400,000 maestros necesarios y 80,000 existentes» (serie, pieza 07): un documento del IMCO de 2015 con datos de Mexicanos Primero habla de 85 a 100 mil maestros adicionales. Conviene revisar esa pieza.",
+  "IA en universidades: las notas de prensa sobre la encuesta de la SEP no coinciden (71 %, 76 % y casi 80 % desconoce reglas). Se usa la más reciente (La Razón, 28-jul-2026). No se abrió el informe original.",
+  "Argentina: nacimientos y caso del jardín vienen del post de Martín Varsavsky; no se verificaron en la fuente oficial. El post se los atribuye.",
+  "Recomendados: 73 % sin programa es n = 15, muestra chica; se usa el 70 % de toda la muestra (n = 40).",
+  "Siguen fuera el salario docente de $7,890 MXN, el 44 % de consultas sin respuesta y el 93 % de conexión nocturna."
+ ],
+ "descartados": [
+  "Vacaciones y regreso el 7 de enero (Proceso 4K, SEP): ya salió el 9 y 23-nov y el 14-dic.",
+  "PISA (IMCO: su investigación más leída de 2026, 1.6K vistas): ya salió el 16-nov y el 14-dic.",
+  "Celulares y teléfonos básicos (3.4K): sin dato propio y ya salió el 9-nov.",
+  "Libros de texto, Nueva Escuela Mexicana y reclutamiento de menores: pelea de partidos.",
+  "Bullying, inscripciones y aguinaldo: sin conversación mexicana relevante esta semana."
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "tema": "«Maestros reales para la privada, IA para la pública»",
+   "por_que_es_tendencia": "Manumanito contó la teoría de que las escuelas privadas tendrán maestros reales y las públicas educación por IA: 16.9K vistas, 1,698 likes y 114 guardados. Fue la conversación mexicana sobre escuela privada más grande que encontré.",
+   "ligas": [
+    "https://x.com/manumanito/status/2133982690583916861"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mar 22-dic 8:00",
+   "texto": "El trato humano no va a ser el lujo del colegio privado. Ya es lo que lo llena.\n\nEsta semana corrió una teoría en X: maestros reales para la privada, inteligencia artificial para la pública.\n\nMira lo que ya pasa en los colegios con primaria de nuestros Rayos X. De cada 100 familias que preguntan, se inscriben 3. De cada 100 que llegan a la cita, 40.\n\nSí, quien va a la cita ya venía más interesado. También es la primera vez que alguien lo recibe por su nombre.\n\nLa IA puede contestar a las 11 de la noche. Recibir a la familia te toca a ti.\n\nNo es IA o personas. Es qué le toca a cada quien.\n\n¿Cuánto tarda una familia en hablar con una persona en tu colegio?",
+   "tarjeta": {
+    "etiqueta": "MAESTROS REALES O IA",
+    "arriba": "Lo humano",
+    "tachado": "será un lujo.",
+    "respuesta": "Ya es lo que inscribe.",
+    "pie": "De cada 100 que preguntan, se inscriben 3. De cada 100 en cita, 40. Rayos X, colegios con primaria (n = 32 y 33)."
+   },
+   "fuente": "SuperLeads, Rayos X corte 29-oct-2026, colegios con primaria: conversión prospecto a inscrito, mediana 3.2 % (n = 32); cierre en cita, mediana 40 % (n = 33). Muestra de instituciones que pidieron diagnóstico, no el país. La relación con el trato humano es lectura de Ricardo, no causa medida.",
+   "visual": "visuales/2026-12-21/Tendencia 01 · Ya es lo que inscribe · v1 · 2026-12-21 09h15.png"
+  },
+  {
+   "n": 2,
+   "tema": "IA en la universidad: todos la usan, casi nadie conoce las reglas",
+   "por_que_es_tendencia": "Volvió a circular la encuesta de la SEP a universitarios con la frase «la IA ya entró al salón, las reglas no» (1.8K vistas, 62 reposts), junto a un post sobre un examen con agentes de IA (272 likes). Ángulo nuevo: las reglas, no el uso. Se toma el dato sin nombrar ni etiquetar a quien lo publicó.",
+   "ligas": [
+    "https://x.com/_JRLB_/status/2133226233378766885",
+    "https://x.com/JoseMarioMX/status/2134619832570040777",
+    "https://www.razon.com.mx/mexico/2026/07/28/usa-ia-90-de-universitarios-y-menos-de-la-mitad-verifica/"
+   ],
+   "tipo": "texto",
+   "embudo": "confianza",
+   "hora_sugerida": "mar 22-dic 13:30",
+   "texto": "Tu universidad no tiene un problema de inteligencia artificial. Tiene un problema de reglas.\n\nMás de 90 % de los universitarios ya usa IA. Más de 76 % dice que no conoce ninguna norma de su institución sobre el tema (encuesta de la SEP, 1.14 millones de estudiantes).\n\nEntonces cada maestro inventa la suya. En un salón es trampa. En el de junto es tarea.\n\nEl alumno no está haciendo trampa. Está adivinando.\n\nNo es el alumno. No es el maestro. Es una regla que nadie escribió.\n\nY cabe en una hoja: qué se permite, qué se declara y cómo se califica.\n\nPregunta para rectores: si un papá te la pide hoy, ¿se la puedes mandar?",
+   "fuente": "SEP, Encuesta Nacional Usos y Percepciones sobre la Inteligencia Artificial Generativa (ENIAG 2025): 1,143,451 estudiantes; más de 90 % la usa y más de 76 % no conoce normativa institucional. Vía La Razón, 28-jul-2026. «Cada maestro inventa la suya» es lectura de Ricardo."
+  },
+  {
+   "n": 3,
+   "tema": "Natalidad: jardines que se quedan sin alumnos",
+   "por_que_es_tendencia": "Martín Varsavsky publicó que en Argentina nace casi la mitad de niños que hace once años y que ya cierran jardines: 74K vistas, 1,097 likes, 166 respuestas. Es de Argentina, pero es la misma pregunta de los dueños de colegio en México.",
+   "ligas": [
+    "https://x.com/martinvars/status/2134304809746378866"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mié 23-dic 8:00",
+   "texto": "La natalidad no cierra un colegio de golpe. Avisa durante años.\n\nEsta semana se movió el caso de un jardín de Buenos Aires con casi 40 años de historia. Tenía 90 alumnos. Bajó a 55. Para 2027 llevaba 17 inscritos. Cierra (lo cuenta Martín Varsavsky).\n\nNo puedes hacer que nazcan más niños. Sí puedes cuidar por dónde te llegan las familias.\n\nEn nuestros Rayos X, la mitad de los alumnos nuevos de un colegio con primaria llega por recomendación. Y 70 % de las instituciones no tiene programa de recomendados.\n\nTu mejor canal funciona solo, sin nadie a cargo.\n\nNo es la natalidad. Es dejar a la suerte lo que sí depende de ti.\n\n¿Quién es responsable de las recomendaciones en tu colegio?",
+   "tarjeta": {
+    "etiqueta": "NACEN MENOS NIÑOS",
+    "arriba": "Tu riesgo",
+    "tachado": "es la natalidad.",
+    "respuesta": "Es no tener un plan.",
+    "pie": "70 % no tiene programa de recomendados. Rayos X, oct-2026 (n = 40)."
+   },
+   "fuente": "Caso del jardín: post de Martín Varsavsky, 19-dic-2026, sin verificar en fuente oficial. SuperLeads, Rayos X corte 29-oct-2026: llegan por recomendación, mediana 50 % en colegios con primaria (n = 32); sin programa de recomendados, 70 % de toda la muestra (n = 40). Muestra de instituciones que pidieron diagnóstico, no el país.",
+   "visual": "visuales/2026-12-21/Tendencia 03 · Es no tener un plan · v1 · 2026-12-21 09h15.png"
+  },
+  {
+   "n": 4,
+   "tema": "«La colegiatura no cuesta solo lo que dice el recibo»",
+   "por_que_es_tendencia": "El consejo financiero de Dalila Mena, sumar inscripción, uniformes, útiles, festivales y excursiones y dividir entre 12, tuvo 1.3K vistas y respuestas de familias que agregaban conceptos («faltan varios»). Poco alcance, pero es la voz directa de quien paga colegiatura.",
+   "ligas": [
+    "https://x.com/DaliMenaG/status/2132493895594365415"
+   ],
+   "tipo": "texto",
+   "embudo": "confianza",
+   "hora_sugerida": "sáb 26-dic 13:30",
+   "texto": "Tu colegio no es caro. Es una sorpresa.\n\nEsta semana una mamá explicó en X cómo calcular lo que de verdad cuesta un colegio: inscripción, uniformes, útiles, festivales, excursiones. Le contestaron que faltaban conceptos.\n\nEn los colegios con primaria de nuestros Rayos X, la colegiatura típica es de $3,825 MXN al mes y la inscripción de $4,000 MXN. Solo ahí ya hay un mes más que nadie mencionó.\n\nLa familia no se enoja por el precio. Se enoja por enterarse tarde.\n\nNo es el monto. Es el orden en que lo cuentas.\n\nPon el total del año en una hoja y entrégala en la primera cita.\n\n¿Tu colegio la tiene?",
+   "fuente": "SuperLeads, Rayos X corte 29-oct-2026, colegios con primaria: colegiatura mensual mediana $3,825 MXN (n = 34); inscripción mediana $4,000 MXN (n = 15). Muestra de instituciones que pidieron diagnóstico, no el país. «Se enoja por enterarse tarde» es lectura de Ricardo, no medición. La autora se describe como mamá de dos en su perfil."
+  },
+  {
+   "n": 5,
+   "tema": "Plataforma pública y gratuita de inglés",
+   "por_que_es_tendencia": "La SEP anunció el 16-dic un acuerdo para una plataforma pública de inglés en educación superior (5.1K vistas) y la discusión fue si es una burla o un avance. Se deja fuera el pleito y se toma el fondo: cómo se demuestra que un alumno sabe inglés.",
+   "ligas": [
+    "https://x.com/SEP_mx/status/2133276503316017517",
+    "https://www.cronica.com.mx/nacional/2026/12/16/sep-y-atd-lanzaran-plataforma-digital-para-ensenanza-de-idiomas-en-nivel-superior/"
+   ],
+   "tipo": "largo",
+   "embudo": "confianza",
+   "hora_sugerida": "lun 28-dic 20:30",
+   "texto": "«Bilingüe» no es un nivel de inglés. Es una palabra en la barda.\n\nEl gobierno anunció una plataforma pública para aprender inglés en la universidad. La discusión fue si sirve o no. La pregunta de fondo es otra: ¿por qué hay que empezar en la universidad?\n\nEn 2015, Mexicanos Primero examinó a egresados de secundaria pública. 97 % no alcanzó el nivel que marca el plan de estudios.\n\nAños de clase de inglés. Y casi nadie lo supo hasta que alguien les puso un examen.\n\nEse es el mecanismo: se contaron las horas, no el resultado.\n\nA un colegio privado le puede pasar lo mismo. Las 3 preguntas que yo haría antes de pagar uno bilingüe:\n\n1. ¿Con qué nivel sale un alumno de sexto? A2, B1, el que sea, pero uno.\n2. ¿Qué examen externo lo comprueba?\n3. ¿Cuántos de la última generación lo lograron?\n\nSi contestas las tres, ya no compites por precio. Compites con una prueba.\n\nNo es el maestro de inglés. Es un sistema que cobra por horas y no enseña el resultado.\n\nEl inglés gratis ya viene. ¿Qué demuestra el tuyo?",
+   "fuente": "Plataforma: SEP (16-dic-2026) y Crónica (16-dic-2026); acuerdo firmado para educación superior pública, sin fecha de arranque. Dato: Mexicanos Primero, «Sorry» (enero 2015), egresados de secundaria pública; serie «La realidad de la educación», pieza 07. Las tres preguntas y el paso a colegios privados son opinión de Ricardo."
+  }
+ ]
+}
