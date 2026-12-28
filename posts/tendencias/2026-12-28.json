@@ -1,0 +1,111 @@
+{
+ "semana": "2026-12-21 a 2026-12-28",
+ "estado": "propuesta, sin programar: Ricardo aprueba en el chat",
+ "buscado_con": "BrowserOS neo · búsqueda de X (Top, lang:es, since:2026-12-21) y panel Trending: colegiaturas, escuelas privadas, colegio privado, inscripciones colegio 2027, SEP escuelas, maestros México, PISA México, inteligencia artificial alumnos, bullying, celular en la escuela, universidad privada, regreso a clases 2027, preescolar México, bachillerato sin examen, egresados y empleo",
+ "nota_horas": "Empiezan el lunes 4 de enero: del 23-dic al 1-ene es temporada de baja intensidad. La lista de programados de X (@ricardolopezrey) aparece vacía al 28-dic; se confirma otra vez al programar. El post 5 pierde sentido después del 29 de enero.",
+ "titulares_que_funcionaron": "Corte 27-dic: alcance muy bajo y parejo (21 a 76 vistas, 0 likes), sin ganador claro. Arriba siguen la negación corta («La reinscripción no es un trámite», 76) y el dato de mercado («México no tiene 45,000 colegios privados», 71).",
+ "alertas_de_datos": [
+  "Cobertura: IMCO publica 61.6 % en preescolar y Expansión 61.5 %, ambos con datos de la SEP. En primaria no coinciden (93.1 % contra 98 %), por eso primaria no se usa.",
+  "Prepa sin examen: 26.2 % (Comipems 2024) lo citó la SEP vía Manuel Pedrero; 74.2 % (2026, Valle de México) viene de Excélsior. Son cifras de la SEP, sin evaluación independiente, y los dos procesos no son idénticos: la UNAM y el IPN mantuvieron su examen en 2026.",
+  "Preparatorias en Rayos X: n = 14, muestra chica. El post lo dice.",
+  "Un solo maestro: la cifra viene de El Sol de México (X y Facebook); la nota completa no abrió y no se vio su fuente original.",
+  "Sueldos: 59 por cada 100 viene del post de IMCO; no se encontró el estudio con la tabla. Se usa la proporción y ningún monto, porque IMCO y Data México difieren mucho en pesos.",
+  "Dato viejo en la serie: la pieza 04 dice 65 de cada 100 escuelas públicas sin computadoras ni internet (2023-2024). El Universal publicó con datos de la SEP 2025-2026: 57.3 % sin internet y 56.1 % sin computadoras. Miden cosas distintas; conviene revisar la pieza antes de volver a citarla.",
+  "Siguen fuera el salario docente de $7,890 MXN, el 44 % de consultas sin respuesta y el 93 % de conexión nocturna."
+ ],
+ "descartados": [
+  "Escuelas sin computadora ni internet (El Universal, 8.4K vistas, 200 likes): lo más movido de México esta semana, pero el tema ya salió cuatro veces.",
+  "Despedir maestros (declaración de un empresario) y escuelas militarizadas: pelea política con nombres propios.",
+  "PISA como tema propio: ya salió el 16-nov y el 14-dic; aquí solo apoya el post 4.",
+  "Colegiaturas, inscripciones, bullying e IA: anuncios o ruido de otros países, sin conversación mexicana relevante."
+ ],
+ "posts": [
+  {
+   "n": 1,
+   "tema": "Preescolar: la cobertura más baja de la década",
+   "por_que_es_tendencia": "IMCO publicó que la cobertura neta de preescolar cayó a 61.6 %, la más baja en diez años: 3.3K vistas, 100 likes y 70 reposts. Entre lo más movido de México sobre educación esta semana.",
+   "ligas": [
+    "https://x.com/imcomx/status/2135774939781140946",
+    "https://politica.expansion.mx/mexico/2026/08/31/regreso-a-clases-menos-ninos-inician-ciclo-escolar"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "lun 4-ene 8:00",
+   "texto": "A tu kínder no solo le faltan los niños que no nacieron. Le faltan los que sí nacieron y no van.\n\nEn México, casi 4 de cada 10 niños en edad de preescolar no están inscritos. La cobertura cayó a 61.6 %, la más baja de la década (IMCO, con datos de la SEP).\n\nEse porcentaje ya descuenta la natalidad: mide, de los niños que hay, cuántos van.\n\nEntonces tu competencia no es solo el colegio de enfrente. Es la frase «está muy chiquito, mejor el próximo año».\n\nY a esa familia nadie le explica qué se pierde en ese año. Le mandan la lista de precios.\n\nNo es la natalidad. Es una conversación que nadie está teniendo.\n\n¿Qué le contesta tu colegio a la mamá que dice «mejor el próximo año»?",
+   "tarjeta": {
+    "etiqueta": "KÍNDER VACÍO",
+    "arriba": "Los niños que faltan",
+    "tachado": "no nacieron.",
+    "respuesta": "Nacieron y no van.",
+    "pie": "Cobertura de preescolar: 61.6 %, la más baja de la década. IMCO con datos de la SEP, 2025-2026."
+   },
+   "fuente": "IMCO, 23-dic-2026, con datos de la SEP: cobertura neta de preescolar 61.6 % en 2025-2026. Expansión Política, 31-ago-2026: por qué la cobertura neta no depende de la natalidad (explicación de IMCO). «Mejor el próximo año» es lectura de Ricardo; no hay dato oficial de los motivos.",
+   "visual": "visuales/2026-12-28/Tendencia 01 · Nacieron y no van · v1 · 2026-12-28 09h18.png"
+  },
+  {
+   "n": 2,
+   "tema": "Bachillerato sin examen en todo el país",
+   "por_que_es_tendencia": "La SEP anunció que busca llevar el ingreso sin examen a los 32 estados en 2027. Lo movieron Milenio, Quadratín y Manuel Pedrero (2.3K vistas, 47 likes). Le pega directo a la preparatoria privada.",
+   "ligas": [
+    "https://x.com/YosoyPedrero/status/2137267269805957175",
+    "https://x.com/Milenio/status/2136953433374519753",
+    "https://www.excelsior.com.mx/nacional/mas-191-mil-jovenes-inscribieron-derecho-lugar-sep-74-2-quedo-primera-opcion"
+   ],
+   "tipo": "texto",
+   "embudo": "confianza",
+   "hora_sugerida": "lun 4-ene 13:30",
+   "texto": "El mejor vendedor de muchas prepas privadas nunca estuvo en su nómina. Era el examen de la pública.\n\nY lo están quitando.\n\nEn el Valle de México, en 2024, con examen, 26 de cada 100 aspirantes quedaban en su primera opción. En 2026, sin examen, 74 de cada 100 (cifras de la SEP). La meta es llegar a todo el país en 2027.\n\nEl que no quedaba buscaba una privada. Esa familia llegaba sola, y con prisa.\n\nEn nuestros Rayos X, la institución típica con preparatoria está al 52 % de su capacidad (muestra chica: 14).\n\nNo es la SEP. Es haber dependido del rechazo de otro.\n\nPregunta para directores de prepa: ¿por qué te escogería una familia que sí quedó donde quería?",
+   "fuente": "SEP: 26.2 % en primera opción con Comipems 2024 (vía Manuel Pedrero, 27-dic-2026) y 74.2 % en 2026 (Excélsior, 24-ago-2026), Valle de México; UNAM e IPN mantuvieron examen. Extensión a 32 estados: Milenio, 26-dic-2026. SuperLeads, Rayos X corte 29-oct-2026, instituciones con preparatoria sin nivel superior: ocupación mediana 51.6 % (n = 14). Muestra de instituciones que pidieron diagnóstico, no el país. La dependencia del examen es lectura de Ricardo."
+  },
+  {
+   "n": 3,
+   "tema": "11,368 primarias con un solo maestro",
+   "por_que_es_tendencia": "El Sol de México publicó que una de cada diez primarias públicas tiene un solo maestro, que además hace la administración. Alcance chico en X (263 vistas), pero cayó en una semana en que se discutió mucho a los maestros. Se toma el dato, no el pleito.",
+   "ligas": [
+    "https://x.com/elsolde_mexico/status/2136952698046165260"
+   ],
+   "tipo": "tarjeta",
+   "embudo": "alcance",
+   "hora_sugerida": "mar 5-ene 8:00",
+   "texto": "11,368 primarias públicas en México tienen un solo maestro. Da todos los grados y además lleva la administración (El Sol de México).\n\nNos parece increíble. Y tu colegio hace lo mismo con admisiones.\n\nEn nuestros Rayos X, el colegio típico con primaria tiene cero asesores de admisiones. Cero.\n\nContesta la recepcionista, entre una llamada y un niño con fiebre. O la directora, a las 9 de la noche.\n\nNadie diría que ese maestro no trabaja. Trabaja por seis. Tu recepcionista también.\n\nNo es la persona. Es el sistema que le dio tres puestos y un solo sueldo.\n\n¿Quién en tu colegio tiene admisiones como su único trabajo?",
+   "tarjeta": {
+    "etiqueta": "UN SOLO MAESTRO",
+    "arriba": "Admisiones en tu colegio",
+    "tachado": "es un equipo.",
+    "respuesta": "Es el rato libre de alguien.",
+    "pie": "Asesores de admisiones en el colegio típico con primaria: 0. Rayos X, oct-2026 (n = 34)."
+   },
+   "fuente": "El Sol de México, 26-dic-2026: 11,368 primarias públicas con un solo maestro, una de cada diez. SuperLeads, Rayos X corte 29-oct-2026, colegios con primaria: asesores de admisiones, mediana 0 (n = 34). Muestra de instituciones que pidieron diagnóstico, no el país. Las escenas de recepción son ilustración de Ricardo, no medición.",
+   "visual": "visuales/2026-12-28/Tendencia 03 · Es el rato libre de alguien · v1 · 2026-12-28 09h18.png"
+  },
+  {
+   "n": 4,
+   "tema": "Cuánto gana quien enseña a los más chicos",
+   "por_que_es_tendencia": "IMCO recordó hoy que por cada 100 pesos de un docente universitario, uno de preescolar gana 59 (297 vistas a la hora de la búsqueda), y el 21-dic que 69.7 % de los alumnos no llega al nivel básico de matemáticas en PISA 2025 (64 likes). Juntos cuentan una historia que nadie contó.",
+   "ligas": [
+    "https://x.com/imcomx/status/2137564230358331872",
+    "https://x.com/imcomx/status/2135133224124698958"
+   ],
+   "tipo": "largo",
+   "embudo": "confianza",
+   "hora_sugerida": "mié 6-ene 20:30",
+   "texto": "El problema de matemáticas de México no empieza en secundaria. Empieza donde menos pagamos.\n\nPor cada 100 pesos que gana un docente universitario, uno de preescolar gana 59 (IMCO).\n\nY a los 15 años, casi 7 de cada 10 alumnos no alcanzan el nivel básico de matemáticas (PISA 2025).\n\nNo digo que una cosa cause la otra. Digo que el sistema paga más mientras más tarde llega el maestro.\n\nEs como construir una casa y ahorrar en los cimientos.\n\nMuchos colegios privados copiamos esa tabla sin preguntarnos por qué. Las 3 preguntas que yo pondría en la próxima junta de consejo:\n\n1. ¿Cuánto gana tu maestra de kínder contra tu maestro de prepa?\n2. ¿Cuántas maestras de preescolar se te han ido en dos años?\n3. Cuando una familia visita kínder, ¿le presentas a la maestra o le enseñas los juegos?\n\nLa familia que entra a los 3 años puede quedarse más de una década. La decisión de quedarse la toma con esa maestra.\n\nNo es la maestra. Es la tabla de sueldos que heredamos.\n\n¿Te animas a contestar la primera en voz alta?",
+   "fuente": "IMCO, 28-dic-2026: por cada 100 pesos de un docente universitario, 59 de uno de preescolar. IMCO, 21-dic-2026, con datos de OCDE, PISA 2025: 69.7 % por debajo del nivel básico en matemáticas. La relación entre ambos, la tabla heredada y el peso de la maestra en la permanencia son opinión de Ricardo."
+  },
+  {
+   "n": 5,
+   "tema": "Regreso a clases y primer megapuente de 2027",
+   "por_que_es_tendencia": "El calendario de enero fue lo que más medios repitieron: N+ (2.9K vistas), Radio Fórmula (1.3K y 1.1K), El Debate, Telediario. Regreso el jueves 7 de enero y primer puente del 29 de enero al 1 de febrero.",
+   "ligas": [
+    "https://x.com/nmas/status/2135211221960028167",
+    "https://x.com/Radio_Formula/status/2136548725342269591",
+    "https://www.radioformula.com.mx/nacional/sep-todos-los-puentes-y-viernes-sin-clases-que-tendran-los-alumnos-de-educacion-basica-en-2027-20261219-0062.html"
+   ],
+   "tipo": "texto",
+   "embudo": "alcance",
+   "hora_sugerida": "jue 7-ene 13:30",
+   "texto": "El primer megapuente del año no es descanso para tu colegio. Es tu mejor fin de semana de visitas.\n\nHoy regresan las clases y todos ya buscaron el siguiente puente: del viernes 29 de enero al lunes 1 de febrero.\n\nEse sábado muchos papás no trabajan. Es de los pocos días en que pueden ir los dos a conocer un colegio.\n\nY justo empieza febrero. En nuestros Rayos X, 62 % de los colegios con primaria lo señala entre sus meses de más inscripciones.\n\nLa familia tiene el tiempo. El colegio tiene el candado puesto.\n\nNo es falta de interés. Es un horario hecho para el colegio y no para quien lo elige.\n\nAbre el sábado 30 de enero, de 10 a 1. ¿Quién de tu equipo recibe?",
+   "fuente": "Calendario SEP 2026-2027 vía Radio Fórmula (20 y 25-dic-2026): regreso el 7-ene; puente del 29-ene al 1-feb. SuperLeads, Rayos X corte 29-oct-2026, colegios con primaria: febrero entre los meses de mayor inscripción, 62 % (n = 24). Muestra de instituciones que pidieron diagnóstico, no el país. «Mejor fin de semana» es opinión de Ricardo."
+  }
+ ]
+}
